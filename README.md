@@ -1,10 +1,12 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Akash&fontSize=64&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Cybersecurity%20%E2%80%A2%20Full-Stack%20Development&descAlignY=60&descSize=20" alt="Header banner" width="100%" />
+
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=3000&pause=900&color=2563EB&center=true&vCenter=true&width=800&lines=Akash;Cybersecurity+Enthusiast;Full-Stack+Developer;Building+secure%2C+useful+software" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=820&lines=Cybersecurity+Enthusiast;Full-Stack+Developer;Building+secure%2C+useful+software;Ethical+Hacker+in+Training" alt="Typing animation" />
 </a>
 
-**Final-year B.Tech CSE student · Bapatla Engineering College · Class of 2027**
+**B.Tech Computer Science & Engineering student at Bapatla Engineering College · Expected 2027**
 
 <p>
   <a href="mailto:[your-email]"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -18,25 +20,21 @@
 
 ## About
 
-I'm a computer science student with hands-on cybersecurity and ethical hacking experience. I build full-stack web applications and focus on securing them from the start: input validation, authentication, and safe deployment.
+I'm a computer science student with cybersecurity and ethical hacking internship experience. I build full-stack applications and prioritize secure application design, thoughtful validation, and dependable user experiences.
 
-I'm looking for **cybersecurity, software engineering, or full-stack internships and junior roles**.
+I'm focused on cybersecurity and full-stack development, and I'm looking for cybersecurity, software engineering, or full-stack internships and junior roles.
 
 ## Currently
 
-- Strengthening secure application design and the OWASP Top 10
-- Building **PhishGuard**, an explainable URL risk analyzer
-- Open to opportunities starting 2027
+- Developing my skills in secure application design and web security.
+- Learning modern full-stack development, API design, and deployment practices.
+- Building practical projects that bring security and usable software together.
 
 ## Featured Projects
 
 | Project | Stack | Summary | Links |
 | --- | --- | --- | --- |
-| **PhishGuard** | ![Flask](https://img.shields.io/badge/-Flask-000?style=flat-square&logo=flask) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) | Scores URLs for phishing risk using explainable, offline heuristics | [Live](https://phishguard-url-analyzer.onrender.com) · [Code](https://github.com/Akashnukathoti-1104/phishguard-url-analyzer) |
-| **PocketTrack** | ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![JWT](https://img.shields.io/badge/-JWT-000?style=flat-square) | Authenticated expense tracker with a responsive interface | [Live](https://pockettrack-expense-manager.onrender.com) · [Code](https://github.com/Akashnukathoti-1104/pockettrack-expense-manager) |
-| **Apex F1 Dashboard** | ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/-Express-000?style=flat-square&logo=express) | Searchable season and driver standings with a points chart | [Live](https://apex-f1-dashboard.onrender.com) · [Code](https://github.com/Akashnukathoti-1104/apex-f1-dashboard) |
-
-<sub>Live links become active after each project is deployed on Render.</sub>
+| *No projects are currently verified live on Render.* | — | Project links will be added when their demos are live. | — |
 
 ## Skills
 
@@ -45,15 +43,15 @@ I'm looking for **cybersecurity, software engineering, or full-stack internships
 
 <br>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 
 </details>
 
@@ -62,10 +60,10 @@ I'm looking for **cybersecurity, software engineering, or full-stack internships
 
 <br>
 
-![Web Security](https://img.shields.io/badge/Web_Security-1F6FEB?style=flat-square)
-![Ethical Hacking](https://img.shields.io/badge/Ethical_Hacking-1F6FEB?style=flat-square)
-![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white)
-![Network Security](https://img.shields.io/badge/Network_Security-1F6FEB?style=flat-square)
+![Web Security](https://img.shields.io/badge/Web_Security-1F6FEB?style=for-the-badge)
+![Ethical Hacking](https://img.shields.io/badge/Ethical_Hacking-1F6FEB?style=for-the-badge)
+![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
+![Network Security](https://img.shields.io/badge/Network_Security-1F6FEB?style=for-the-badge)
 
 </details>
 
@@ -74,29 +72,43 @@ I'm looking for **cybersecurity, software engineering, or full-stack internships
 
 <br>
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 
 </details>
+
+## Contribution Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dist/github-contribution-grid-snake-dark.svg" />
+  <img alt="Animated contribution snake" src="dist/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
 
 ## GitHub Stats
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Akashnukathoti-1104&show_icons=true&hide_border=true&theme=transparent&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" />
-  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Akashnukathoti-1104&show_icons=true&hide_border=true&theme=transparent" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Akashnukathoti-1104&show_icons=true&hide_border=true&theme=github_dark" />
+  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Akashnukathoti-1104&show_icons=true&hide_border=true&theme=default" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Akashnukathoti-1104&layout=compact&hide_border=true&theme=transparent&title_color=58a6ff&text_color=c9d1d9" />
-  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akashnukathoti-1104&layout=compact&hide_border=true&theme=transparent" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Akashnukathoti-1104&layout=compact&hide_border=true&theme=github_dark" />
+  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akashnukathoti-1104&layout=compact&hide_border=true&theme=default" />
 </picture>
 
-<img alt="Contribution streak" src="https://streak-stats.demolab.com?user=Akashnukathoti-1104&hide_border=true&background=0,0,0,0" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Akashnukathoti-1104&hide_border=true&theme=dark&background=0,00000000" />
+  <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=Akashnukathoti-1104&hide_border=true&theme=default&background=0,FFFFFF00" />
+</picture>
 
 </div>
 
@@ -107,9 +119,9 @@ I'm looking for **cybersecurity, software engineering, or full-stack internships
 
 <br>
 
-**B.Tech, Computer Science & Engineering**
-Bapatla Engineering College (affiliated with Acharya Nagarjuna University), Bapatla, Andhra Pradesh
-Expected 2027
+**B.Tech, Computer Science & Engineering**  
+Bapatla Engineering College, affiliated with Acharya Nagarjuna University  
+Bapatla, Andhra Pradesh · Expected 2027
 
 </details>
 
@@ -118,10 +130,10 @@ Expected 2027
 
 <br>
 
-**Cybersecurity and Ethical Hacking Intern**, CodTech IT Solutions Pvt. Ltd. (Intern ID: CITS2003)
+**Cybersecurity and Ethical Hacking Intern** · CodTech IT Solutions Pvt. Ltd. · Intern ID: CITS2003
 
-- [Add one outcome, for example: "Tested a web application for common OWASP Top 10 vulnerabilities."]
-- [Add one tool or method, for example: "Used Burp Suite and Nmap for reconnaissance and analysis."]
+- [Add a verifiable internship accomplishment.]
+- [Add relevant tools or methods you used.]
 
 </details>
 
@@ -130,7 +142,7 @@ Expected 2027
 
 <br>
 
-- [Add certifications you have completed, with the issuing organization and year.]
+- [Add certifications completed, with issuer and year.]
 
 </details>
 
@@ -146,5 +158,9 @@ I'm open to conversations about cybersecurity, web development, and internship o
 ---
 
 <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="Footer banner" width="100%" />
+
 <sub>Profile views: <img src="https://komarev.com/ghpvc/?username=Akashnukathoti-1104&style=flat-square&color=2563EB" alt="profile views" /></sub>
+
 </div>
