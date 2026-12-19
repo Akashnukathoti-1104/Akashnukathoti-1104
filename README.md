@@ -1,40 +1,52 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Akash&fontSize=64&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Cybersecurity%20%E2%80%A2%20Full-Stack%20Development&descAlignY=60&descSize=20" alt="Header banner" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Akash&fontSize=64&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Computer%20Science%20Student%20%C2%B7%20Aspiring%20Software%20Engineer&descAlignY=60&descSize=18" alt="Akash — Computer Science Student · Aspiring Software Engineer" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=820&lines=Cybersecurity+Enthusiast;Full-Stack+Developer;Building+secure%2C+useful+software;Ethical+Hacker+in+Training" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=820&lines=Computer+Science+Student;Aspiring+Software+Engineer;Cybersecurity+Enthusiast;Open+to+Entry-Level+Opportunities" alt="Typing animation" />
 </a>
 
-**B.Tech Computer Science & Engineering student at Bapatla Engineering College · Expected 2027**
+![Open to Work](https://img.shields.io/badge/Open_to_Work-Entry_Level-2EA44F?style=for-the-badge)
 
-<p>
-  <a href="mailto:[your-email]"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="[your-linkedin-url]"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/Akashnukathoti-1104"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
+**Final-year B.Tech Computer Science & Engineering student · Bapatla Engineering College · Graduating 2027**
 
 </div>
 
----
+<p align="center">
+  <a href="mailto:[your-email]"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="[your-linkedin-url]"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/Akashnukathoti-1104"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="[your-resume-link]"><img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
+</p>
+
+<p align="center">
+  <a href="#about">About</a> ·
+  <a href="#live-projects">Projects</a> ·
+  <a href="#skills">Skills</a> ·
+  <a href="#contribution-activity">Activity</a> ·
+  <a href="#github-stats">Stats</a> ·
+  <a href="#background">Background</a> ·
+  <a href="#lets-connect">Contact</a>
+</p>
 
 ## About
 
-I'm a computer science student with cybersecurity and ethical hacking internship experience. I build full-stack applications and prioritize secure application design, thoughtful validation, and dependable user experiences.
+I'm a Computer Science & Engineering student who enjoys building software and learning how systems stay secure.
 
-I'm focused on cybersecurity and full-stack development, and I'm looking for cybersecurity, software engineering, or full-stack internships and junior roles.
+I'm looking for an entry-level role in software engineering, cybersecurity, or IT, and I'm open to learning on the job.
 
 ## Currently
 
-- Developing my skills in secure application design and web security.
-- Learning modern full-stack development, API design, and deployment practices.
-- Building practical projects that bring security and usable software together.
+- Building projects to put what I learn into practice.
+- Strengthening core CS fundamentals.
+- Open to entry-level opportunities starting in 2027.
 
-## Featured Projects
+## Live Projects
 
-| Project | Stack | Summary | Links |
-| --- | --- | --- | --- |
-| *No projects are currently verified live on Render.* | — | Project links will be added when their demos are live. | — |
+| Project | Stack | What it does | Try it | Code |
+| --- | --- | --- | --- | --- |
+
+*No demos are listed until their URLs respond to a live check.*
 
 ## Skills
 
@@ -63,7 +75,6 @@ I'm focused on cybersecurity and full-stack development, and I'm looking for cyb
 ![Web Security](https://img.shields.io/badge/Web_Security-1F6FEB?style=for-the-badge)
 ![Ethical Hacking](https://img.shields.io/badge/Ethical_Hacking-1F6FEB?style=for-the-badge)
 ![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
-![Network Security](https://img.shields.io/badge/Network_Security-1F6FEB?style=for-the-badge)
 
 </details>
 
@@ -73,7 +84,7 @@ I'm focused on cybersecurity and full-stack development, and I'm looking for cyb
 <br>
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
@@ -132,8 +143,8 @@ Bapatla, Andhra Pradesh · Expected 2027
 
 **Cybersecurity and Ethical Hacking Intern** · CodTech IT Solutions Pvt. Ltd. · Intern ID: CITS2003
 
-- [Add a verifiable internship accomplishment.]
-- [Add relevant tools or methods you used.]
+- [Add a verifiable internship outcome.]
+- [Add tools or methods used during the internship.]
 
 </details>
 
@@ -148,7 +159,7 @@ Bapatla, Andhra Pradesh · Expected 2027
 
 ## Let's Connect
 
-I'm open to conversations about cybersecurity, web development, and internship opportunities.
+Open to internships, entry-level roles, and project collaboration.
 
 <p>
   <a href="mailto:[your-email]"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -164,3 +175,5 @@ I'm open to conversations about cybersecurity, web development, and internship o
 <sub>Profile views: <img src="https://komarev.com/ghpvc/?username=Akashnukathoti-1104&style=flat-square&color=2563EB" alt="profile views" /></sub>
 
 </div>
+
+<!-- PROFILE_REFRESH: 2026-12-19 -->
