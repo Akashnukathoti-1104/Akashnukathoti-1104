@@ -16,7 +16,7 @@
   <a href="mailto:akashnukathoti147@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/akashnukathoti/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/Akashnukathoti-1104"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://drive.google.com/drive/u/0/home?ms=pt:2448%3Bs:1339%3Bvp:9,14"><img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
+  <a href="[https://drive.google.com/drive/u/0/home?ms=pt:2448%3Bs:1339%3Bvp:9,14](https://drive.google.com/file/d/1QHuHqvApo9molYlrBzpj6jN3l5l7R6D2/view?usp=sharing)"><img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
 </p>
 
 <p align="center">
