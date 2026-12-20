@@ -13,10 +13,9 @@
 </div>
 
 <p align="center">
-  <a href="mailto:akashnukathoti147@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:[your-email]"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/akashnukathoti/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/Akashnukathoti-1104"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="[https://drive.google.com/drive/u/0/home?ms=pt:2448%3Bs:1339%3Bvp:9,14](https://drive.google.com/file/d/1QHuHqvApo9molYlrBzpj6jN3l5l7R6D2/view?usp=sharing)"><img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
 </p>
 
 <p align="center">
@@ -31,22 +30,21 @@
 
 ## About
 
-I'm a Computer Science & Engineering student who enjoys building software and learning how systems stay secure.
+I'm a Computer Science & Engineering student who enjoys building software and learning how systems stay secure. My work spans Python, web development, data science, cloud fundamentals, and cybersecurity.
 
-I'm looking for an entry-level role in software engineering, cybersecurity, or IT, and I'm open to learning on the job.
+I'm looking for an entry-level role in software engineering, cybersecurity, or IT. I enjoy practical learning and am open to learning on the job.
 
 ## Currently
 
-- Building projects to put what I learn into practice.
-- Strengthening core CS fundamentals.
+- Building projects across software development and cybersecurity.
+- Strengthening core CS fundamentals and DSA problem solving.
 - Open to entry-level opportunities starting in 2027.
 
 ## Live Projects
 
 | Project | Stack | What it does | Try it | Code |
 | --- | --- | --- | --- | --- |
-
-*No demos are listed until their URLs respond to a live check.*
+| **Password Strength Checker** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | Evaluates password strength and provides improvement feedback. | [Live Demo](https://password-strength-checker-vllo.onrender.com/) | [Code](https://github.com/Akashnukathoti-1104/Password-Strength-Checker) |
 
 ## Skills
 
@@ -141,19 +139,59 @@ Bapatla, Andhra Pradesh · Expected 2027
 
 <br>
 
-**Cybersecurity and Ethical Hacking Intern** · CodTech IT Solutions Pvt. Ltd. · Intern ID: CITS2003
+- **Python Developer Intern** · Codec Technologies Pvt. Ltd. · 29 March 2026–29 April 2026 · 1-month AICTE & ICAC approved program
+- **Artificial Intelligence Intern** · SkillDzire · 5 May 2025–20 June 2025
+- **Campus Ambassador** · Skill Intern · 1 March 2025–30 March 2025
+- **Cybersecurity and Ethical Hacking Intern** · CodTech IT Solutions Pvt. Ltd. · Intern ID CITS2003 · Dates not supplied
 
-- [Add a verifiable internship outcome.]
-- [Add tools or methods used during the internship.]
+**CodTech projects**
+
+- XSS Vulnerability Lab — demonstrated Cross-Site Scripting behavior and prevention concepts.
+- Password Strength Checker — evaluates password strength and gives improvement feedback.
+- Zero-Knowledge Proof Lab — interactive Python CLI deployed on Render.
+- PHISHLINE — browser-based phishing awareness and detection lab with 10 interactive tabs and test-suite coverage.
 
 </details>
 
 <details>
-<summary><b>Certifications</b></summary>
+<summary><b>Certifications and Learning</b></summary>
 
 <br>
 
-- [Add certifications completed, with issuer and year.]
+- Oracle Cloud Infrastructure 2025 Certified Foundations Associate — Oracle · October 2025 · Credential `3233145800CI25FNDCFA`
+- Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate — Oracle · October 2025 · Credential `3233145800CI25AICFA`
+- Basics of Python, Level 7 — Cambridge International Qualifications / UniAthena · June 2025 · Credential `251388751.CR641`
+- Introduction to Data Science — Simplilearn SkillUp · 9 November 2025
+- Cybersecurity Certificate Course One — Google Cloud
+- Generative AI, 45-hour course — Google Cloud Skills Boost via L4G · October 2025
+- AI Fluency: Framework & Foundations — Anthropic · Date not supplied
+- Data Science & Analytics — HP LIFE / HP Foundation · April 2025
+- Communication Skills — TCS iON · November 2025 · Credential `51306-29276391-1016`
+- Introduction to Critical Infrastructure Protection — OPSWAT Academy · March 2025 · Credential `0Qg0MmrtjQ`
+- SOAR: AI to be Aware — Microsoft / NCVET, Skill India · 9 November 2025 · Credential `2025092068122781-095956`
+- Building RAG Apps Using MongoDB — MongoDB · November 2025
+- SQL (Basic) — HackerRank · March 2025 · Credential `83D6000A380B`
+- Prompt Design in Vertex AI — Google · October 2024
+- AWS Certification Course — Amazon · November 2025
+- DSA-251 Roadmap — ProPeers · November 2025
+- Network Cable — LetsDefend · November 2025
+- Accenture Interview Preparation — Unstop · November 2025 · Credential `18785825-9a45-44b2-a45f-f81de73994bf`
+- Software Engineer Role Certification — HackerRank · October 2025 · Credential `AE3315A3551F`
+- Online Quiz on Viksit Bharat Young Leaders Dialogue 2026 — Ministry of Youth Affairs & Sports, India · September 2025
+
+</details>
+
+<details>
+<summary><b>Hackathons and Events</b></summary>
+
+<br>
+
+- Hack to Future-2025 Hackathon — GIT Belagavi (ACE-CSI) with CodeChef, KLS GIT · 30–31 May 2025
+- GitHub Copilot Dev Days 2026 — Hyderabad · Microsoft Fabric User Group Hyderabad with GitHub · 28 March 2026
+- Guntur Coding Championship — Student Nexus Guntur · 23 March · Year not supplied
+- WOW 2026 Hackathon · 2026
+- Tech Horizon 2.0 Hackathon
+- **People's Priorities** · WOW 2026 Hackathon · AI-powered civic governance platform with voice input, photo-based issue detection, and citizen notifications.
 
 </details>
 
@@ -163,7 +201,7 @@ Open to internships, entry-level roles, and project collaboration.
 
 <p>
   <a href="mailto:[your-email]"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="[your-linkedin-url]"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/akashnukathoti/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 ---
@@ -175,5 +213,3 @@ Open to internships, entry-level roles, and project collaboration.
 <sub>Profile views: <img src="https://komarev.com/ghpvc/?username=Akashnukathoti-1104&style=flat-square&color=2563EB" alt="profile views" /></sub>
 
 </div>
-
-<!-- PROFILE_REFRESH: 2026-12-19 -->
