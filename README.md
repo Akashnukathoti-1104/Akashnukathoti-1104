@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Akash&fontSize=64&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Computer%20Science%20Student%20%C2%B7%20Aspiring%20Software%20Engineer&descAlignY=60&descSize=18" alt="Akash — Computer Science Student · Aspiring Software Engineer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Nukathoti Akash&fontSize=64&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Computer%20Science%20Student%20%C2%B7%20Aspiring%20Software%20Engineer&descAlignY=60&descSize=18" alt="Akash — Computer Science Student · Aspiring Software Engineer" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=820&lines=Computer+Science+Student;Aspiring+Software+Engineer;Cybersecurity+Enthusiast;Open+to+Entry-Level+Opportunities" alt="Typing animation" />
